@@ -10,6 +10,11 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box;}
 
+html,body{
+width:100%;
+overflow-x:hidden;
+}
+
 body{
 font-family:'Montserrat', sans-serif;
 background:#FFFFFF;
@@ -17,9 +22,11 @@ color:#000;
 line-height:1.7;
 }
 
+/* HEADER */
+
 header{
 background:#1c1c1c;
-padding:20px 8%;
+padding:20px 6%;
 display:flex;
 justify-content:space-between;
 align-items:center;
@@ -35,59 +42,82 @@ letter-spacing:3px;
 .top-whatsapp{
 background:#25D366;
 color:#FFFFFF;
-padding:14px 26px;
+padding:12px 22px;
 border-radius:8px;
 text-decoration:none;
 font-weight:600;
-display:flex;
-align-items:center;
-gap:8px;
 box-shadow:0 6px 20px rgba(0,0,0,0.25);
-transition:0.3s;
+transition:.3s;
 }
 
 .top-whatsapp:hover{background:#1EBE5D;}
 
+/* HERO */
+
 .hero{
 background:linear-gradient(to bottom, #1a1a1a 0%, #7a7a7a 100%);
-padding:120px 20px 100px 20px;
+padding:100px 6% 90px;
 text-align:center;
 color:#fff;
 }
 
 .hero h1{
 font-family:'Playfair Display', serif;
-font-size:60px;
-font-weight:500;
+font-size:52px;
+line-height:1.2;
 margin-bottom:40px;
+word-break:break-word;
 }
 
 .btn-main{
 background:#25D366;
 color:#fff;
 padding:18px 40px;
-border-radius:40px;
+border-radius:50px;
 text-decoration:none;
 font-size:20px;
 font-weight:600;
 display:inline-block;
 box-shadow:0 15px 35px rgba(0,0,0,0.35);
-transition:0.3s;
 }
 
-.btn-main:hover{background:#1EBE5D;}
+/* FOTO */
 
-.section{
-padding:90px 8%;
+.photo-section{
+padding:70px 6%;
 text-align:center;
 }
 
-.section:nth-child(even){background:#F7F7F7;}
+.photo-box{
+background:#F2F2F2;
+padding:20px;
+border-radius:10px;
+max-width:750px;
+margin:0 auto;
+}
+
+.photo-box img{
+width:100%;
+max-width:600px;
+border-radius:8px;
+display:block;
+margin:0 auto;
+}
+
+/* SEÇÕES */
+
+.section{
+padding:90px 6%;
+text-align:center;
+}
+
+.section:nth-child(even){
+background:#F7F7F7;
+}
 
 .section h2{
-font-size:36px;
-margin-bottom:40px;
-font-weight:500;
+font-size:34px;
+margin-bottom:35px;
 }
 
 .highlight{
@@ -104,15 +134,15 @@ font-size:20px;
 
 .content-text{
 max-width:900px;
-margin:0 auto 40px auto;
+margin:0 auto 40px;
 }
 
 .feature-title{
 font-family:'Playfair Display', serif;
 color:#7a7a7a;
 font-weight:600;
-font-size:24px;
-margin-top:50px;
+font-size:22px;
+margin-top:40px;
 margin-bottom:15px;
 }
 
@@ -121,8 +151,8 @@ margin-bottom:15px;
 .faq details{
 background:#1c1c1c;
 color:#fff;
-padding:20px;
-margin-bottom:10px;
+padding:18px;
+margin-bottom:12px;
 border-radius:6px;
 cursor:pointer;
 text-align:left;
@@ -130,14 +160,14 @@ text-align:left;
 
 .faq summary{
 font-weight:600;
-font-size:18px;
+font-size:17px;
 }
 
 .faq p{
 margin-top:15px;
 color:#000;
 background:#f2f2f2;
-padding:20px;
+padding:18px;
 border-radius:6px;
 }
 
@@ -208,22 +238,19 @@ line-height:1.6;
 
 .google-logo{
 width:65px;
-height:auto;
-object-fit:contain;
-opacity:0.95;
+opacity:.95;
 }
 
 .btn-whatsapp{
 background:#25D366;
 color:#fff;
 padding:16px 36px;
-border-radius:40px;
+border-radius:50px;
 text-decoration:none;
 font-size:18px;
 font-weight:600;
 display:inline-block;
 box-shadow:0 10px 25px rgba(0,0,0,0.25);
-transition:0.3s;
 margin-top:50px;
 }
 
@@ -233,7 +260,7 @@ bottom:20px;
 right:20px;
 background:#25D366;
 color:#fff;
-padding:16px 24px;
+padding:16px 22px;
 border-radius:50px;
 font-weight:600;
 text-decoration:none;
@@ -249,6 +276,10 @@ text-align:center;
 }
 
 footer strong{color:#fff;}
+
+@media(max-width:768px){
+.hero h1{font-size:38px;}
+}
 </style>
 </head>
 
@@ -262,6 +293,12 @@ footer strong{color:#fff;}
 <section class="hero">
 <h1>Advogada Especialista<br>em Direito Previdenciário</h1>
 <a href="https://wa.me/5511940165873" class="btn-main">Clique aqui para falar AGORA</a>
+</section>
+
+<section class="photo-section">
+<div class="photo-box">
+<img src="foto-dra.jpg" alt="Dra. Valesca Cassiano">
+</div>
 </section>
 
 <section class="section">
@@ -313,7 +350,7 @@ Mais de <span class="big-number">8.000</span> clientes atendidos com excelência
 </section>
 
 <section class="section faq">
-<h2>Restou alguma dúvida?</h2>
+<h2>Restou alguma dúvida? Clique e veja as respostas</h2>
 
 <details>
 <summary>Quem tem direito à aposentadoria pelo INSS?</summary>
@@ -339,7 +376,6 @@ Mais de <span class="big-number">8.000</span> clientes atendidos com excelência
 
 <section class="section">
 <h2>Algumas das avaliações dos nossos clientes no Google</h2>
-
 <div class="reviews-container">
 
 <div class="google-review">
