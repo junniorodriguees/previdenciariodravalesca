@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Valesca Cassiano | Direito Previdenciário</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@300;400;500;600&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+font-family:'Montserrat', sans-serif;
+background:#FFFFFF;
+color:#000;
+line-height:1.7;
+}
+
+header{
+background:#1c1c1c;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-family:'Playfair Display', serif;
+color:#FFFFFF;
+font-size:20px;
+letter-spacing:3px;
+}
+
+.top-whatsapp{
+background:#25D366;
+color:#FFFFFF;
+padding:14px 26px;
+border-radius:8px;
+text-decoration:none;
+font-weight:600;
+display:flex;
+align-items:center;
+gap:8px;
+box-shadow:0 6px 20px rgba(0,0,0,0.25);
+transition:0.3s;
+}
+
+.top-whatsapp:hover{background:#1EBE5D;}
+
+.hero{
+background:linear-gradient(to bottom, #1a1a1a 0%, #7a7a7a 100%);
+padding:120px 20px 100px 20px;
+text-align:center;
+color:#fff;
+}
+
+.hero h1{
+font-family:'Playfair Display', serif;
+font-size:60px;
+font-weight:500;
+margin-bottom:40px;
+}
+
+.btn-main{
+background:#25D366;
+color:#fff;
+padding:18px 40px;
+border-radius:40px;
+text-decoration:none;
+font-size:20px;
+font-weight:600;
+display:inline-block;
+box-shadow:0 15px 35px rgba(0,0,0,0.35);
+transition:0.3s;
+}
+
+.btn-main:hover{background:#1EBE5D;}
+
+.section{
+padding:90px 8%;
+text-align:center;
+}
+
+.section:nth-child(even){background:#F7F7F7;}
+
+.section h2{
+font-size:36px;
+margin-bottom:40px;
+font-weight:500;
+}
+
+.highlight{
+font-family:'Playfair Display', serif;
+color:#7a7a7a;
+font-weight:600;
+}
+
+.big-number{
+color:#7a7a7a;
+font-weight:700;
+font-size:20px;
+}
+
+.content-text{
+max-width:900px;
+margin:0 auto 40px auto;
+}
+
+.feature-title{
+font-family:'Playfair Display', serif;
+color:#7a7a7a;
+font-weight:600;
+font-size:24px;
+margin-top:50px;
+margin-bottom:15px;
+}
+
+/* FAQ */
+
+.faq details{
+background:#1c1c1c;
+color:#fff;
+padding:20px;
+margin-bottom:10px;
+border-radius:6px;
+cursor:pointer;
+text-align:left;
+}
+
+.faq summary{
+font-weight:600;
+font-size:18px;
+}
+
+.faq p{
+margin-top:15px;
+color:#000;
+background:#f2f2f2;
+padding:20px;
+border-radius:6px;
+}
+
+/* REVIEWS */
+
+.reviews-container{
+max-width:900px;
+margin:0 auto;
+text-align:left;
+}
+
+.google-review{
+background:#fff;
+border:1px solid #dadce0;
+border-radius:12px;
+padding:20px;
+margin-bottom:20px;
+font-family:'Roboto', sans-serif;
+}
+
+.review-top{
+display:flex;
+justify-content:space-between;
+align-items:flex-start;
+}
+
+.review-profile{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.review-profile img{
+width:48px;
+height:48px;
+border-radius:50%;
+object-fit:cover;
+}
+
+.review-name{
+font-weight:500;
+font-size:15px;
+color:#202124;
+}
+
+.review-level{
+font-size:13px;
+color:#5f6368;
+}
+
+.review-stars{
+color:#fbbc04;
+font-size:14px;
+margin:4px 0;
+}
+
+.review-date{
+font-size:13px;
+color:#5f6368;
+}
+
+.review-text{
+margin-top:12px;
+font-size:14px;
+color:#202124;
+line-height:1.6;
+}
+
+.google-logo{
+width:65px;
+height:auto;
+object-fit:contain;
+opacity:0.95;
+}
+
+.btn-whatsapp{
+background:#25D366;
+color:#fff;
+padding:16px 36px;
+border-radius:40px;
+text-decoration:none;
+font-size:18px;
+font-weight:600;
+display:inline-block;
+box-shadow:0 10px 25px rgba(0,0,0,0.25);
+transition:0.3s;
+margin-top:50px;
+}
+
+.whatsapp-float{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:#fff;
+padding:16px 24px;
+border-radius:50px;
+font-weight:600;
+text-decoration:none;
+box-shadow:0 10px 25px rgba(0,0,0,0.35);
+z-index:999;
+}
+
+footer{
+background:#1c1c1c;
+color:#CCCCCC;
+padding:60px 20px;
+text-align:center;
+}
+
+footer strong{color:#fff;}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Dra. Valesca Cassiano</div>
+<a href="https://wa.me/5511940165873" class="top-whatsapp">Atendimento Gratuito</a>
+</header>
+
+<section class="hero">
+<h1>Advogada Especialista<br>em Direito Previdenciário</h1>
+<a href="https://wa.me/5511940165873" class="btn-main">Clique aqui para falar AGORA</a>
+</section>
+
+<section class="section">
+<h2>Atuação em <span class="highlight">Direito Previdenciário</span></h2>
+
+<div class="content-text">
+<p>
+Dra. Valesca Cassiano é advogada com mais de 15 anos de experiência, com ampla atuação em Direito Previdenciário, dedicada à defesa dos direitos dos segurados do INSS com estratégia, técnica e atendimento humanizado. Destaca-se por sua agilidade na condução dos casos e experiência em cada um deles.
+</p>
+
+<p style="margin-top:30px;font-weight:600;">
+Mais de <span class="big-number">2.200</span> processos conduzidos.
+</p>
+
+<p>
+Mais de <span class="big-number">8.000</span> clientes atendidos com excelência.
+</p>
+</div>
+
+<h2>Como posso te ajudar</h2>
+<p>Veja abaixo quais tipos de causas podemos te ajudar</p>
+
+<div class="feature-title">Salário-maternidade</div>
+<p>Garantia do direito à licença e ao benefício financeiro durante o período de maternidade, assegurando proteção à mãe e ao bebê.</p>
+
+<div class="feature-title">BPC/LOAS (Benefício de Prestação Continuada)</div>
+<p>Amparo financeiro a pessoas idosas ou com deficiência que não possuem meios de sustento, garantindo dignidade e segurança social.</p>
+
+<div class="feature-title">Aposentadoria por Idade</div>
+<p>Segurança e dignidade na melhor idade. Orientamos e acompanhamos todo o processo para garantir que você receba o benefício no momento certo, com o valor justo.</p>
+
+<div class="feature-title">Aposentadoria por Tempo de Contribuição</div>
+<p>Reconhecemos seu esforço e sua trajetória profissional. Cuidamos do cálculo e da comprovação das contribuições para assegurar o benefício que você conquistou com anos de trabalho.</p>
+
+<div class="feature-title">Auxílio-Doença e Aposentadoria por Invalidez</div>
+<p>Proteção para quem precisa se afastar do trabalho. Atuamos na concessão ou revisão de benefícios por incapacidade, garantindo que sua saúde e renda estejam amparadas.</p>
+
+<div class="feature-title">Pensão por Morte</div>
+<p>Amparo financeiro para quem ficou. Garantimos os direitos de dependentes e familiares que perderam o segurado, com acompanhamento humanizado e eficiente.</p>
+
+<div class="feature-title">Revisão de Benefícios</div>
+<p>Corrigimos erros e aumentamos o valor do seu benefício. Revisamos cálculos e contribuições para identificar falhas que podem garantir o recebimento de valores retroativos.</p>
+
+<div class="feature-title">Planejamento Previdenciário</div>
+<p>Aposente-se com segurança e sem surpresas. Fazemos um estudo completo do seu histórico para definir o melhor momento e forma de se aposentar, maximizando seus ganhos.</p>
+
+<a href="https://wa.me/5511940165873" class="btn-whatsapp">Falar com a advogada especialista</a>
+
+</section>
+
+<section class="section faq">
+<h2>Restou alguma dúvida?</h2>
+
+<details>
+<summary>Quem tem direito à aposentadoria pelo INSS?</summary>
+<p>Todo trabalhador que contribui para o INSS, seja como empregado, autônomo, empresário ou contribuinte facultativo, pode ter direito à aposentadoria. O tipo de benefício e o tempo necessário variam conforme as regras de transição e a modalidade (idade, tempo de contribuição, especial, por invalidez, entre outras).</p>
+</details>
+
+<details>
+<summary>O que é o BPC/LOAS e quem pode receber?</summary>
+<p>O Benefício de Prestação Continuada (BPC/LOAS) é destinado a pessoas com deficiência e idosos com 65 anos ou mais que comprovem baixa renda. Diferente da aposentadoria, ele não exige contribuições ao INSS, mas sim a comprovação de vulnerabilidade social.</p>
+</details>
+
+<details>
+<summary>Posso revisar meu benefício previdenciário?</summary>
+<p>Sim. Caso o valor do seu benefício esteja incorreto ou haja erro de cálculo nas contribuições, é possível entrar com uma ação de revisão. Esse processo pode resultar em aumento do valor mensal e pagamento retroativo das diferenças.</p>
+</details>
+
+<details>
+<summary>O que é planejamento previdenciário e por que ele é importante?</summary>
+<p>O planejamento previdenciário é um estudo personalizado que analisa todo o histórico de contribuições para identificar o melhor momento e a forma mais vantajosa de se aposentar. Ele evita prejuízos e garante que você receba o máximo possível dentro da lei.</p>
+</details>
+
+</section>
+
+<section class="section">
+<h2>Algumas das avaliações dos nossos clientes no Google</h2>
+
+<div class="reviews-container">
+
+<div class="google-review">
+<div class="review-top">
+<div class="review-profile">
+<img src="cliente1.jpg" alt="Enésia Silva">
+<div>
+<div class="review-name">Enésia Silva</div>
+<div class="review-level">Local Guide · 12 avaliações</div>
+<div class="review-stars">★★★★★</div>
+<div class="review-date">há 2 meses</div>
+</div>
+</div>
+<img class="google-logo" src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg">
+</div>
+<div class="review-text">
+Advogada excelente, estou maravilhada com tudo, desde o atendimento até a solução do meu caso. Simplesmente amei ela!
+</div>
+</div>
+
+<div class="google-review">
+<div class="review-top">
+<div class="review-profile">
+<img src="cliente2.jpg" alt="Mércia Rodrigues">
+<div>
+<div class="review-name">Mércia Rodrigues</div>
+<div class="review-level">8 avaliações</div>
+<div class="review-stars">★★★★★</div>
+<div class="review-date">há 3 meses</div>
+</div>
+</div>
+<img class="google-logo" src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg">
+</div>
+<div class="review-text">
+Foi o caso mais rápido que eu resolvi na justiça e com certeza nada disso seria possível sem a Dra. Valesca! Impossível não se apaixonar por ela, vendo-a trabalhar com tanta paixão! Obrigadaaaa!
+</div>
+</div>
+
+<div class="google-review">
+<div class="review-top">
+<div class="review-profile">
+<img src="cliente3.jpg" alt="Lucas Lima">
+<div>
+<div class="review-name">Lucas Lima</div>
+<div class="review-level">5 avaliações</div>
+<div class="review-stars">★★★★★</div>
+<div class="review-date">há 1 mês</div>
+</div>
+</div>
+<img class="google-logo" src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg">
+</div>
+<div class="review-text">
+Essa advogada é diferenciada! Não estou comentando só pelo fato de ter dado tudo certo, pois disso eu já tinha certeza desde o primeiro momento que ela me passou toda essa confiança em seu trabalho. O que eu não poderia mesmo é ser ingrato e perder a oportunidade de vir aqui externar toda a minha gratidão. Eu estava muito aflito e ansioso, até nisso ela conseguiu me acalmar, com toda essa segurança que ela passa e esse profissionalismo absurdo! Muito obrigado, doutora!
+</div>
+</div>
+
+</div>
+</section>
+
+<a href="https://wa.me/5511940165873" class="whatsapp-float">
+WhatsApp da Advogada
+</a>
+
+<footer>
+<p><strong>Dra. Valesca Cassiano</strong></p>
+<p>OAB/SP 317.259</p>
+<p>Atendimento online em todo o Brasil</p>
+<p>WhatsApp: +55 11 94016-5873</p>
+<p style="margin-top:20px;font-size:13px;">© 2026 - Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
